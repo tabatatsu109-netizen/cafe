@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAFE TERRACE | 一杯のコーヒーから、心ほどける時間を。</title>
+  <meta name="description" content="CAFE TERRACE — 厳選した豆と、こだわりの空間。日常の中に、ほっとできる時間を。" />
+
+  <!-- ============================================================
+    🎨 テンプレートカスタマイズガイド
+    ---------------------------------------------------------------
+    店舗名      → このファイル内「CAFE TERRACE」を一括置換
+    キャッチコピー → #hero の .hero-copy を変更
+    メインカラー → style.css の :root --brand を変更
+    ロゴ        → .logo-wordmark の文字を変更 or <img>に差し替え
+    SNSリンク   → data.js の SHOP_DATA.sns を変更
+    住所・時間  → data.js の SHOP_DATA を変更
+    写真        → data.js の各 img: "" を変更
+
+    CMS化予定   → NEWS_DATA / MENU_DATA / GALLERY_DATA
+  ============================================================ -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Sans+JP:wght@300;400;500;700&family=DM+Sans:wght@300;400;500;600&family=Shippori+Mincho:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER
+  ============================================================ -->
+  <header id="header">
+    <div class="header-inner container">
+
+      <a href="#" class="logo">
+        <!-- ロゴ画像に差し替える場合: <img src="logo.svg" alt="CAFE TERRACE" height="36"> -->
+        <span class="logo-icon">☕</span>
+        <span class="logo-wordmark">CAFE TERRACE</span>
+      </a>
+
+      <nav class="nav-desktop">
+        <a href="#about">ABOUT</a>
+        <a href="#concept">CONCEPT</a>
+        <a href="#menu">MENU</a>
+        <a href="#gallery">GALLERY</a>
+        <a href="#news">NEWS</a>
+        <a href="#access">ACCESS</a>
+      </nav>
+
+      <a href="#contact" class="btn-reserve">ご予約・お問い合わせ</a>
+
+      <button class="hamburger" id="hamburger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="nav-mobile" id="mobileNav">
+      <a href="#about" class="mnav-item">ABOUT</a>
+      <a href="#concept" class="mnav-item">CONCEPT</a>
+      <a href="#menu" class="mnav-item">MENU</a>
+      <a href="#gallery" class="mnav-item">GALLERY</a>
+      <a href="#news" class="mnav-item">NEWS</a>
+      <a href="#access" class="mnav-item">ACCESS</a>
+      <a href="#contact" class="mnav-item mnav-cta">ご予約・お問い合わせ</a>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       1. HERO
+  ============================================================ -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1800&q=85&auto=format&fit=crop"
+        alt="カフェの雰囲気"
+        class="hero-img"
+        id="heroImg"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content container">
+      <p class="hero-eyebrow fade-in">Specialty Coffee &amp; Seasonal Food</p>
+      <h1 class="hero-copy fade-in delay-1">
+        一杯のコーヒーから、<br />
+        <em>心ほどける時間</em>を。
+      </h1>
+      <p class="hero-lead fade-in delay-2">
+        丁寧に淹れた一杯と、季節の恵みをのせた食事。<br />
+        日常の中に、ほっとできる場所があります。
+      </p>
+      <div class="hero-btns fade-in delay-3">
+        <a href="#menu" class="btn-primary">メニューを見る</a>
+        <a href="#access" class="btn-outline">店舗情報</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span class="scroll-word">SCROLL</span>
+      <span class="scroll-bar"></span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       2. ABOUT
+  ============================================================ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-visual scroll-reveal">
+          <div class="about-img-frame">
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=85&auto=format&fit=crop"
+              alt="コーヒーを淹れる"
+            />
+          </div>
+          <div class="about-accent-img">
+            <img
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=500&q=85&auto=format&fit=crop"
+              alt="カフェ内装"
+            />
+          </div>
+          <div class="about-years">
+            <span class="years-num">08</span>
+            <span class="years-text">Years of<br />Crafting</span>
+          </div>
+        </div>
+
+        <div class="about-body">
+          <div class="scroll-reveal">
+            <p class="section-en">ABOUT</p>
+            <h2 class="section-title">お店について</h2>
+            <div class="title-deco"></div>
+          </div>
+          <div class="scroll-reveal delay-1">
+            <p class="about-message">
+              このカフェは、「誰もが立ち寄れる、あたたかい場所」を作りたいという想いから生まれました。
+            </p>
+            <p class="about-text">
+              バリスタとして10年以上の経験を持つオーナーが、世界各地のコーヒー農園を訪れ、
+              厳選した豆だけをお届けしています。コーヒーは1杯1杯、丁寧にハンドドリップ。
+              食材は地元の生産者から直接仕入れ、季節ごとに変わるメニューをご用意しています。
+            </p>
+            <p class="about-text">
+              忙しい毎日の中で、ここに来たら少しだけゆっくりできる。そんな場所であり続けたいと思っています。
+            </p>
+            <p class="about-sign">— Owner, CAFE TERRACE</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       3. CONCEPT
+  ============================================================ -->
+  <section id="concept" class="section section-tint">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-en">CONCEPT</p>
+        <h2 class="section-title">4つの<em>こだわり</em></h2>
+        <div class="title-deco center"></div>
+      </div>
+      <div class="concept-grid" id="conceptGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       4. MENU
+  ============================================================ -->
+  <section id="menu" class="section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-en">MENU</p>
+        <h2 class="section-title">人気<em>メニュー</em></h2>
+        <div class="title-deco center"></div>
+        <p class="section-lead">季節の素材と丁寧な仕事が生む、心に残る味。</p>
+      </div>
+
+      <div class="menu-tabs" id="menuTabs"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+
+      <div class="menu-more scroll-reveal">
+        <a href="#" class="btn-text-link">
+          フルメニューを見る
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       5. GALLERY
+  ============================================================ -->
+  <section id="gallery" class="section section-tint">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-en">GALLERY</p>
+        <h2 class="section-title">店内・<em>商品写真</em></h2>
+        <div class="title-deco center"></div>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+      <div class="gallery-instagram scroll-reveal">
+        <a href="#" class="instagram-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          @cafe_terrace をフォローする
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       6. NEWS
+  ============================================================ -->
+  <section id="news" class="section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-en">NEWS</p>
+        <h2 class="section-title">お<em>知らせ</em></h2>
+        <div class="title-deco center"></div>
+      </div>
+      <div class="news-list" id="newsList"></div>
+      <div class="news-more scroll-reveal">
+        <a href="#" class="btn-text-link">
+          すべてのお知らせ
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       7. ACCESS
+  ============================================================ -->
+  <section id="access" class="section section-tint">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-en">ACCESS</p>
+        <h2 class="section-title">アクセス・<em>営業時間</em></h2>
+        <div class="title-deco center"></div>
+      </div>
+      <div class="access-layout">
+        <div class="access-map scroll-reveal">
+          <!-- Google Mapsの埋め込みコードをここに貼り付けてください -->
+          <div class="map-placeholder">
+            <div class="map-inner">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <p>Googleマップを埋め込む</p>
+              <span>index.html の .map-placeholder を<br>&lt;iframe&gt;タグに差し替えてください</span>
+            </div>
+          </div>
+        </div>
+        <div class="access-info scroll-reveal delay-1" id="accessInfo"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       8. CONTACT
+  ============================================================ -->
+  <section id="contact" class="section section-contact">
+    <div class="contact-bg">
+      <img
+        src="https://images.unsplash.com/photo-1442975631134-6f1e0e8ddf39?w=1400&q=80&auto=format&fit=crop"
+        alt="カフェ"
+      />
+      <div class="contact-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="contact-inner scroll-reveal">
+        <p class="section-en light">CONTACT</p>
+        <h2 class="contact-title">ご予約・<em>お問い合わせ</em></h2>
+        <p class="contact-lead">
+          ランチ・ディナーのご予約、貸切のご相談など<br />
+          お気軽にお問い合わせください。
+        </p>
+        <div class="contact-btns">
+          <a href="tel:00000000000" class="btn-contact-tel">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.11 11.9a19.79 19.79 0 01-3.07-8.67A2 2 0 013.11 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            000-0000-0000
+          </a>
+          <a href="#" class="btn-contact-form">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            メールで問い合わせる
+          </a>
+          <a href="#" class="btn-contact-ig">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-logo">CAFE TERRACE</span>
+          <p class="footer-catch">一杯のコーヒーから、心ほどける時間を。</p>
+          <div class="footer-sns" id="footerSns"></div>
+        </div>
+        <div class="footer-nav">
+          <h4>MENU</h4>
+          <a href="#about">ABOUT</a>
+          <a href="#concept">CONCEPT</a>
+          <a href="#menu">MENU</a>
+          <a href="#gallery">GALLERY</a>
+          <a href="#news">NEWS</a>
+          <a href="#access">ACCESS</a>
+        </div>
+        <div class="footer-info" id="footerInfo"></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 CAFE TERRACE. All Rights Reserved.</p>
+        <p class="footer-note">※このサイトはテンプレートサンプルです。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
